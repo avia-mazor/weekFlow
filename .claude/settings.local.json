@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter create . --org com.weeklyrouting --project-name weekly_routine)",
+      "Read(//c/Users/AVIA/AppData/Local/**)",
+      "Read(//c//**)",
+      "Bash(cmd.exe /c \"where flutter 2>nul && flutter --version 2>nul\")",
+      "Bash(cmd.exe /c \"where flutter\")",
+      "Bash(flutter analyze --no-fatal-infos)",
+      "Bash(cmd /c \"flutter analyze --no-fatal-infos 2>&1\")",
+      "Bash(cmd /c \"flutter analyze --no-fatal-infos\")",
+      "Bash(where flutter)",
+      "Read(//c/flutter/**)",
+      "Read(//c/src/flutter/**)",
+      "Bash(echo $PATH)",
+      "Bash(/c/Users/AVIA/flutter/bin/flutter.bat analyze --no-fatal-infos)",
+      "Bash(/c/Users/AVIA/flutter/bin/flutter.bat test test/scheduling/scheduling_engine_test.dart)",
+      "Bash(/c/Users/AVIA/flutter/bin/flutter.bat analyze lib/models/routine_block.dart lib/screens/templates/templates_screen.dart)",
+      "Bash(/c/Users/AVIA/flutter/bin/flutter.bat devices)",
+      "Bash(/c/Users/AVIA/flutter/bin/flutter.bat run -d RZCRA00WATP)",
+      "Bash(/c/Users/AVIA/flutter/bin/flutter.bat create --platforms android .)",
+      "Bash(/c/Users/AVIA/flutter/bin/flutter.bat doctor)",
+      "Bash(python -c \"from PIL import Image, ImageDraw, ImageFont; print\\(''ok''\\)\")",
+      "Bash(pip install Pillow -q)",
+      "Bash(python3 -c \"from PIL import Image; print\\(''ok''\\)\")",
+      "Bash(pip3 install Pillow)",
+      "Bash(/c/Users/AVIA/AppData/Local/Programs/Python/Python310/python.exe -:*)",
+      "Bash(/c/Users/AVIA/flutter/bin/flutter.bat pub get)",
+      "Bash(/c/Users/AVIA/flutter/bin/flutter.bat pub run flutter_launcher_icons)",
+      "Bash(/c/Users/AVIA/flutter/bin/flutter.bat analyze lib/core/services/widget_service.dart lib/screens/home/home_screen.dart)",
+      "Bash(/c/Users/AVIA/flutter/bin/flutter.bat analyze lib/screens/templates/templates_screen.dart)",
+      "Bash(/c/Users/AVIA/flutter/bin/flutter.bat analyze lib/screens/week/week_screen.dart lib/screens/templates/templates_screen.dart lib/core/utils/date_helper.dart lib/providers/templates_provider.dart)",
+      "Bash(/c/Users/AVIA/flutter/bin/flutter.bat analyze lib/screens/week/week_screen.dart lib/screens/templates/templates_screen.dart)"
+    ]
+  }
+}
